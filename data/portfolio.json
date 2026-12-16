@@ -1,0 +1,272 @@
+{
+  "reels": [
+    {
+      "id": "noivado-renato-sarah",
+      "titulo": "Noivado de Renato e Sarah",
+      "cliente": "",
+      "categoria": "Evento",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/noivado-renato-sarah.mp4",
+      "poster": "assets/media/videos/reels/noivado-renato-sarah.jpg",
+      "duracao": "1:14",
+      "grupo": "eventos"
+    },
+    {
+      "id": "casamento-brunna-gabriel",
+      "titulo": "Casamento de Brunna e Gabriel",
+      "cliente": "",
+      "categoria": "Evento",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/casamento-brunna-gabriel.mp4",
+      "poster": "assets/media/videos/reels/casamento-brunna-gabriel.jpg",
+      "duracao": "1:05",
+      "grupo": "eventos"
+    },
+    {
+      "id": "aniversario-rafaela-50",
+      "titulo": "Os 50 anos da Rafaela",
+      "cliente": "",
+      "categoria": "Evento",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/aniversario-rafaela-50.mp4",
+      "poster": "assets/media/videos/reels/aniversario-rafaela-50.jpg",
+      "duracao": "0:51",
+      "grupo": "eventos"
+    },
+    {
+      "id": "hermanos-burguer",
+      "titulo": "Do fogo ao prato",
+      "cliente": "Hermanos Burguer",
+      "categoria": "Gastronomia",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/hermanos-burguer.mp4",
+      "poster": "assets/media/videos/reels/hermanos-burguer.jpg",
+      "duracao": "0:40",
+      "grupo": "gastronomia"
+    },
+    {
+      "id": "alfa-casa-1",
+      "titulo": "Casa com piscina e cascata",
+      "cliente": "Alfa Engenharia",
+      "categoria": "Imóvel",
+      "grupo": "imoveis",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/alfa-casa-1.mp4",
+      "poster": "assets/media/videos/reels/alfa-casa-1.jpg",
+      "duracao": "0:53"
+    },
+    {
+      "id": "alfa-casa-4",
+      "titulo": "Casa com piscina no jardim",
+      "cliente": "Alfa Engenharia",
+      "categoria": "Imóvel",
+      "grupo": "imoveis",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/alfa-casa-4.mp4",
+      "poster": "assets/media/videos/reels/alfa-casa-4.jpg",
+      "duracao": "0:53"
+    },
+    {
+      "id": "alfa-engenharia-tour",
+      "titulo": "Tour por casa pronta",
+      "cliente": "Alfa Engenharia",
+      "categoria": "Imóvel",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/alfa-engenharia-tour.mp4",
+      "poster": "assets/media/videos/reels/alfa-engenharia-tour.jpg",
+      "duracao": "0:56",
+      "grupo": "imoveis"
+    },
+    {
+      "id": "alfa-casa-2",
+      "titulo": "Casa térrea com área gourmet",
+      "cliente": "Alfa Engenharia",
+      "categoria": "Imóvel",
+      "grupo": "imoveis",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/alfa-casa-2.mp4",
+      "poster": "assets/media/videos/reels/alfa-casa-2.jpg",
+      "duracao": "0:53"
+    },
+    {
+      "id": "alfa-casa-3",
+      "titulo": "Casa com fachada em painel ripado",
+      "cliente": "Alfa Engenharia",
+      "categoria": "Imóvel",
+      "grupo": "imoveis",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/alfa-casa-3.mp4",
+      "poster": "assets/media/videos/reels/alfa-casa-3.jpg",
+      "duracao": "0:53"
+    },
+    {
+      "id": "alfa-engenharia-obra",
+      "titulo": "Construímos casas exclusivas",
+      "cliente": "Alfa Engenharia",
+      "categoria": "Obra",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/alfa-engenharia-obra.mp4",
+      "poster": "assets/media/videos/reels/alfa-engenharia-obra.jpg",
+      "duracao": "0:14",
+      "grupo": "imoveis"
+    },
+    {
+      "id": "alfa-engenharia-apresentacao",
+      "titulo": "Conheça a Alfa",
+      "cliente": "Alfa Engenharia",
+      "categoria": "Institucional",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/alfa-engenharia-apresentacao.mp4",
+      "poster": "assets/media/videos/reels/alfa-engenharia-apresentacao.jpg",
+      "duracao": "0:27",
+      "grupo": "imoveis"
+    },
+    {
+      "id": "plante-poesia",
+      "titulo": "Compre um livro de graça",
+      "cliente": "Plante Poesia",
+      "categoria": "Projeto",
+      "grupo": "historias",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/plante-poesia.mp4",
+      "poster": "assets/media/videos/reels/plante-poesia.jpg",
+      "duracao": "0:56"
+    },
+    {
+      "id": "homenagem-memorias",
+      "titulo": "Memórias",
+      "cliente": "",
+      "categoria": "Homenagem",
+      "formato": "reel",
+      "src": "assets/media/videos/reels/homenagem-memorias.mp4",
+      "poster": "assets/media/videos/reels/homenagem-memorias.jpg",
+      "duracao": "1:09",
+      "grupo": "historias"
+    }
+  ],
+  "horizontais": [],
+  "fotos": [
+    {
+      "id": "hermanos-classico",
+      "titulo": "Clássico 180 g",
+      "cliente": "Hermanos Burguer",
+      "src": "assets/media/fotos/hermanos-classico.webp",
+      "mini": "assets/media/fotos/hermanos-classico-mini.webp",
+      "largura": 1440,
+      "altura": 1800,
+      "grupo": "gastronomia"
+    },
+    {
+      "id": "alfa-fachada",
+      "titulo": "Fachada iluminada",
+      "cliente": "Alfa Engenharia",
+      "src": "assets/media/fotos/alfa-fachada.webp",
+      "mini": "assets/media/fotos/alfa-fachada-mini.webp",
+      "largura": 1350,
+      "altura": 1687,
+      "grupo": "imoveis"
+    },
+    {
+      "id": "van-zeller-amsterda",
+      "titulo": "Burger Amsterdã",
+      "cliente": "Van Zeller Burger Co.",
+      "src": "assets/media/fotos/van-zeller-amsterda.webp",
+      "mini": "assets/media/fotos/van-zeller-amsterda-mini.webp",
+      "largura": 1440,
+      "altura": 1800,
+      "grupo": "gastronomia"
+    },
+    {
+      "id": "arara-azul",
+      "titulo": "Arara-azul",
+      "cliente": "",
+      "src": "assets/media/fotos/arara-azul.webp",
+      "mini": "assets/media/fotos/arara-azul-mini.webp",
+      "largura": 1370,
+      "altura": 1440,
+      "grupo": "natureza"
+    },
+    {
+      "id": "hermanos-chope",
+      "titulo": "Chope gelado",
+      "cliente": "Hermanos Burguer",
+      "src": "assets/media/fotos/hermanos-chope.webp",
+      "mini": "assets/media/fotos/hermanos-chope-mini.webp",
+      "largura": 1440,
+      "altura": 1920,
+      "grupo": "gastronomia"
+    },
+    {
+      "id": "alfa-area-gourmet",
+      "titulo": "Área gourmet",
+      "cliente": "Alfa Engenharia",
+      "src": "assets/media/fotos/alfa-area-gourmet.webp",
+      "mini": "assets/media/fotos/alfa-area-gourmet-mini.webp",
+      "largura": 1081,
+      "altura": 865,
+      "grupo": "imoveis"
+    },
+    {
+      "id": "van-zeller-haarlem",
+      "titulo": "Sanduíche Haarlem",
+      "cliente": "Van Zeller Burger Co.",
+      "src": "assets/media/fotos/van-zeller-haarlem.webp",
+      "mini": "assets/media/fotos/van-zeller-haarlem-mini.webp",
+      "largura": 1440,
+      "altura": 1800,
+      "grupo": "gastronomia"
+    },
+    {
+      "id": "hermanos-batata",
+      "titulo": "Batata rústica",
+      "cliente": "Hermanos Burguer",
+      "src": "assets/media/fotos/hermanos-batata.webp",
+      "mini": "assets/media/fotos/hermanos-batata-mini.webp",
+      "largura": 1440,
+      "altura": 1920,
+      "grupo": "gastronomia"
+    },
+    {
+      "id": "alfa-area-gourmet-projeto",
+      "titulo": "Área gourmet, projeto",
+      "cliente": "Alfa Engenharia",
+      "src": "assets/media/fotos/alfa-area-gourmet-projeto.webp",
+      "mini": "assets/media/fotos/alfa-area-gourmet-projeto-mini.webp",
+      "largura": 1080,
+      "altura": 864,
+      "grupo": "imoveis"
+    }
+  ],
+  "categorias_videos": [
+    {
+      "id": "eventos",
+      "nome": "Festas e casamentos"
+    },
+    {
+      "id": "gastronomia",
+      "nome": "Gastronomia"
+    },
+    {
+      "id": "imoveis",
+      "nome": "Imóveis e construtoras"
+    },
+    {
+      "id": "historias",
+      "nome": "Homenagens e projetos"
+    }
+  ],
+  "categorias_fotos": [
+    {
+      "id": "gastronomia",
+      "nome": "Gastronomia"
+    },
+    {
+      "id": "imoveis",
+      "nome": "Arquitetura"
+    },
+    {
+      "id": "natureza",
+      "nome": "Natureza"
+    }
+  ]
+}

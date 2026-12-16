@@ -1,0 +1,49 @@
+{
+  "marca": "Mario Celio",
+  "profissao": "Filmmaker Mobile",
+  "url": "https://www.mariocelio.com.br",
+  "cidades": ["Belém", "Ananindeua", "Marituba"],
+  "contato": {
+    "whatsapp": "5591981278084",
+    "whatsapp_exibicao": "(91) 98127-8084",
+    "instagram": "https://www.instagram.com/mariocelio93/",
+    "instagram_usuario": "@mariocelio93",
+    "mensagem_padrao": "Olá, Mario! Vi seu site e quero um orçamento de filmagem."
+  },
+  "clientes": ["Alfa Engenharia", "Hermanos Burguer", "Van Zeller Burger Co.", "Plante Poesia"],
+  "servicos": [
+    {
+      "id": "reels-marcas",
+      "nome": "Reels para marcas e restaurantes",
+      "descricao": "Vídeos curtos e fotos de produto pensados para o Instagram e o TikTok, do cardápio ao bastidor.",
+      "exemplo": "hermanos-burguer"
+    },
+    {
+      "id": "eventos",
+      "nome": "Aniversários, noivados e casamentos",
+      "descricao": "Cobertura da festa e um Reel editado com a música do casal ou do aniversariante para compartilhar com os convidados.",
+      "exemplo": "casamento-brunna-gabriel"
+    },
+    {
+      "id": "imoveis",
+      "nome": "Imóveis e construtoras",
+      "descricao": "Tours guiados por casas prontas, acompanhamento de obra e vídeos de apresentação da empresa.",
+      "exemplo": "alfa-engenharia-tour"
+    },
+    {
+      "id": "documentarios",
+      "nome": "Projetos, homenagens e minidocumentários",
+      "descricao": "Histórias de pessoas e projetos sociais contadas com entrevista, narração e trilha.",
+      "exemplo": "plante-poesia"
+    }
+  ],
+  "tipos_orcamento": [
+    "Reels para marca ou restaurante",
+    "Aniversário ou festa",
+    "Noivado ou casamento",
+    "Imóvel ou construtora",
+    "Fotografia de produto",
+    "Homenagem ou documentário",
+    "Outro projeto"
+  ]
+}
