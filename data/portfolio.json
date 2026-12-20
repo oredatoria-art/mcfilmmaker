@@ -67,17 +67,6 @@
       "duracao": "0:53"
     },
     {
-      "id": "alfa-engenharia-tour",
-      "titulo": "Tour por casa pronta",
-      "cliente": "Alfa Engenharia",
-      "categoria": "Imóvel",
-      "formato": "reel",
-      "src": "assets/media/videos/reels/alfa-engenharia-tour.mp4",
-      "poster": "assets/media/videos/reels/alfa-engenharia-tour.jpg",
-      "duracao": "0:56",
-      "grupo": "imoveis"
-    },
-    {
       "id": "alfa-casa-2",
       "titulo": "Casa térrea com área gourmet",
       "cliente": "Alfa Engenharia",
@@ -98,28 +87,6 @@
       "src": "assets/media/videos/reels/alfa-casa-3.mp4",
       "poster": "assets/media/videos/reels/alfa-casa-3.jpg",
       "duracao": "0:53"
-    },
-    {
-      "id": "alfa-engenharia-obra",
-      "titulo": "Construímos casas exclusivas",
-      "cliente": "Alfa Engenharia",
-      "categoria": "Obra",
-      "formato": "reel",
-      "src": "assets/media/videos/reels/alfa-engenharia-obra.mp4",
-      "poster": "assets/media/videos/reels/alfa-engenharia-obra.jpg",
-      "duracao": "0:14",
-      "grupo": "imoveis"
-    },
-    {
-      "id": "alfa-engenharia-apresentacao",
-      "titulo": "Conheça a Alfa",
-      "cliente": "Alfa Engenharia",
-      "categoria": "Institucional",
-      "formato": "reel",
-      "src": "assets/media/videos/reels/alfa-engenharia-apresentacao.mp4",
-      "poster": "assets/media/videos/reels/alfa-engenharia-apresentacao.jpg",
-      "duracao": "0:27",
-      "grupo": "imoveis"
     },
     {
       "id": "plante-poesia",
